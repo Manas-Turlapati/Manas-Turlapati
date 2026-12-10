@@ -25,7 +25,7 @@
 
 ## Profile
 
-Computer Science undergraduate at VIT Chennai (**GPA 8.94/10**) and a software engineer at heart — someone who cares about how systems are designed, not just what they do. Experienced in building and deploying full-stack, real-time, and AI-integrated applications using React, Node.js, MongoDB, Socket.io, and WebRTC, with a particular interest in AI-integrated projects. Solid grounding in data structures and algorithms, sharpened through consistent, daily LeetCode practice. Currently preparing for placements at product-based companies, with a focus on building scalable systems and writing clean, maintainable code.
+Computer Science undergraduate at VIT Chennai (**GPA 8.94/10**) and a software engineer at heart — someone who cares about how systems are designed, not just what they do. Experienced in building and deploying full-stack, real-time, and AI-integrated applications using React, Node.js, MongoDB, PostgreSQL, Socket.io, and WebRTC, with a particular interest in AI-integrated projects. Solid grounding in data structures and algorithms, sharpened through consistent, daily LeetCode practice. Currently preparing for placements at product-based companies, with a focus on building scalable systems and writing clean, maintainable code.
 
 <br>
 
@@ -115,9 +115,19 @@ An Airbnb-inspired rental listing platform built on **MVC architecture**, suppor
 
 <br><br>
 
-**🗄️ Database & Cloud**
+**🗄️ Databases**
 
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" /> <img src="https://img.shields.io/badge/Leaflet.js-199900?style=for-the-badge&logo=leaflet&logoColor=white" />
+<sub>**Relational**</sub><br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+
+<sub>**Non-Relational**</sub><br>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+
+<br><br>
+
+**☁️ Cloud & Mapping**
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" /> <img src="https://img.shields.io/badge/Leaflet.js-199900?style=for-the-badge&logo=leaflet&logoColor=white" />
 
 <br><br>
 
@@ -127,7 +137,7 @@ An Airbnb-inspired rental listing platform built on **MVC architecture**, suppor
 
 <br><br>
 
-<img src="https://skillicons.dev/icons?i=java,py,c,cpp,js,html,css,react,nodejs,express,mongodb,git,github,docker,linux,postman&theme=light" />
+<img src="https://skillicons.dev/icons?i=java,py,c,cpp,js,html,css,react,nodejs,express,postgres,mongodb,git,github,docker,linux,postman&theme=light" />
 
 </div>
 
@@ -140,7 +150,8 @@ An Airbnb-inspired rental listing platform built on **MVC architecture**, suppor
 <table>
 <tr><td><strong>Core CS</strong></td><td>Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks</td></tr>
 <tr><td><strong>Real-Time</strong></td><td>WebRTC · Socket.io · STUN/TURN · Signaling · Peer-to-Peer Networking</td></tr>
-<tr><td><strong>Databases & Tools</strong></td><td>MongoDB · Git · GitHub · Docker · Linux · Postman · Cloudinary · Thunder Client</td></tr>
+<tr><td><strong>Databases</strong></td><td><strong>Relational:</strong> PostgreSQL &nbsp;|&nbsp; <strong>Non-Relational:</strong> MongoDB</td></tr>
+<tr><td><strong>Cloud & Tools</strong></td><td>Git · GitHub · Docker · Linux · Postman · Cloudinary · Thunder Client</td></tr>
 </table>
 
 <br>
