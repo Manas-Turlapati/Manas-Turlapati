@@ -25,7 +25,7 @@
 
 ## Profile
 
-Computer Science undergraduate at VIT Chennai (**GPA 8.94/10**) and a software engineer at heart — someone who cares about how systems are designed, not just what they do. Experienced in building and deploying full-stack, real-time, and AI-integrated applications using React, Node.js, MongoDB, PostgreSQL, Socket.io, and WebRTC, with a particular interest in AI-integrated projects. Solid grounding in data structures and algorithms, sharpened through consistent, daily LeetCode practice. Currently preparing for placements at product-based companies, with a focus on building scalable systems and writing clean, maintainable code.
+Computer Science undergraduate at VIT Chennai (**GPA 8.94/10**) and a software engineer at heart — someone who cares about how systems are designed, not just what they do. Experienced in building and deploying full-stack, real-time, and AI-integrated applications using React, Node.js, MongoDB, PostgreSQL, Redis, Socket.io, and WebRTC, with a particular interest in AI-integrated projects. Solid grounding in data structures and algorithms, sharpened through consistent, daily LeetCode practice. Currently preparing for placements at product-based companies, with a focus on building scalable systems and writing clean, maintainable code.
 
 <br>
 
@@ -115,13 +115,16 @@ An Airbnb-inspired rental listing platform built on **MVC architecture**, suppor
 
 <br><br>
 
-**🗄️ Databases**
+**🗄️ Databases & Caching**
 
 <sub>**Relational**</sub><br>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 
 <sub>**Non-Relational**</sub><br>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+
+<sub>**In-Memory / Caching**</sub><br>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
 
 <br><br>
 
@@ -137,7 +140,7 @@ An Airbnb-inspired rental listing platform built on **MVC architecture**, suppor
 
 <br><br>
 
-<img src="https://skillicons.dev/icons?i=java,py,c,cpp,js,html,css,react,nodejs,express,postgres,mongodb,git,github,docker,linux,postman&theme=light" />
+<img src="https://skillicons.dev/icons?i=java,py,c,cpp,js,html,css,react,nodejs,express,postgres,mongodb,redis,git,github,docker,linux,postman&theme=light" />
 
 </div>
 
@@ -150,7 +153,7 @@ An Airbnb-inspired rental listing platform built on **MVC architecture**, suppor
 <table>
 <tr><td><strong>Core CS</strong></td><td>Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks</td></tr>
 <tr><td><strong>Real-Time</strong></td><td>WebRTC · Socket.io · STUN/TURN · Signaling · Peer-to-Peer Networking</td></tr>
-<tr><td><strong>Databases</strong></td><td><strong>Relational:</strong> PostgreSQL &nbsp;|&nbsp; <strong>Non-Relational:</strong> MongoDB</td></tr>
+<tr><td><strong>Databases & Caching</strong></td><td><strong>Relational:</strong> PostgreSQL &nbsp;|&nbsp; <strong>Non-Relational:</strong> MongoDB &nbsp;|&nbsp; <strong>In-Memory:</strong> Redis (Caching, Pub/Sub, Streams, Persistence)</td></tr>
 <tr><td><strong>Cloud & Tools</strong></td><td>Git · GitHub · Docker · Linux · Postman · Cloudinary · Thunder Client</td></tr>
 </table>
 
